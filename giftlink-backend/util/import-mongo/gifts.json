@@ -1,0 +1,18 @@
+[
+ {"id":"1","name":"Wooden Dining Table","category":"Furniture","condition":"Like New","age_days":650,"age_years":1.8,"date_added":1718035200,"image":"table.jpg","description":"Solid oak dining table that seats six."},
+ {"id":"2","name":"Leather Sofa","category":"Furniture","condition":"Good","age_days":1200,"age_years":3.3,"date_added":1717948800,"image":"sofa.jpg","description":"Three-seat brown leather sofa, very comfortable."},
+ {"id":"3","name":"Mountain Bike","category":"Sports","condition":"Good","age_days":900,"age_years":2.5,"date_added":1717862400,"image":"bike.jpg","description":"21-speed mountain bike, recently serviced."},
+ {"id":"4","name":"Acoustic Guitar","category":"Music","condition":"Like New","age_days":400,"age_years":1.1,"date_added":1717776000,"image":"guitar.jpg","description":"Full-size acoustic guitar with soft case."},
+ {"id":"5","name":"Coffee Maker","category":"Appliances","condition":"Good","age_days":730,"age_years":2.0,"date_added":1717689600,"image":"coffee.jpg","description":"Drip coffee maker with a glass carafe."},
+ {"id":"6","name":"Bookshelf","category":"Furniture","condition":"Fair","age_days":1800,"age_years":4.9,"date_added":1717603200,"image":"shelf.jpg","description":"Five-tier wooden bookshelf, sturdy."},
+ {"id":"7","name":"Desk Lamp","category":"Lighting","condition":"Like New","age_days":200,"age_years":0.5,"date_added":1717516800,"image":"lamp.jpg","description":"Adjustable LED desk lamp with USB port."},
+ {"id":"8","name":"Board Game Set","category":"Toys","condition":"Good","age_days":540,"age_years":1.5,"date_added":1717430400,"image":"games.jpg","description":"Bundle of five family board games."},
+ {"id":"9","name":"Winter Jacket","category":"Clothing","condition":"Good","age_days":800,"age_years":2.2,"date_added":1717344000,"image":"jacket.jpg","description":"Warm insulated winter jacket, size medium."},
+ {"id":"10","name":"Ceramic Dinnerware","category":"Kitchen","condition":"Like New","age_days":300,"age_years":0.8,"date_added":1717257600,"image":"plates.jpg","description":"16-piece ceramic dinnerware set."},
+ {"id":"11","name":"Office Chair","category":"Furniture","condition":"Good","age_days":1000,"age_years":2.7,"date_added":1717171200,"image":"chair.jpg","description":"Ergonomic office chair with lumbar support."},
+ {"id":"12","name":"Yoga Mat","category":"Sports","condition":"Like New","age_days":150,"age_years":0.4,"date_added":1717084800,"image":"mat.jpg","description":"Non-slip yoga mat with carrying strap."},
+ {"id":"13","name":"Table Lamp Pair","category":"Lighting","condition":"Good","age_days":600,"age_years":1.6,"date_added":1716998400,"image":"lamps.jpg","description":"Matching pair of bedside table lamps."},
+ {"id":"14","name":"Cookbook Collection","category":"Books","condition":"Good","age_days":1100,"age_years":3.0,"date_added":1716912000,"image":"cookbooks.jpg","description":"Ten assorted cookbooks in good condition."},
+ {"id":"15","name":"Electric Kettle","category":"Appliances","condition":"Like New","age_days":250,"age_years":0.7,"date_added":1716825600,"image":"kettle.jpg","description":"1.7L stainless steel electric kettle."},
+ {"id":"16","name":"Kids Bicycle","category":"Sports","condition":"Fair","age_days":1500,"age_years":4.1,"date_added":1716739200,"image":"kidsbike.jpg","description":"Children's bicycle with training wheels."}
+]

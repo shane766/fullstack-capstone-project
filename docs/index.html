@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GiftLink · Give and receive gifts in your community</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body { font-family: "Segoe UI", system-ui, sans-serif; color: #1b2a2f; }
+    .hero {
+      min-height: 70vh; display: grid; place-items: center; text-align: center;
+      background: linear-gradient(135deg, #2f7d5b, #1b4d3e); color: #fff; padding: 3rem 1.5rem;
+    }
+    .hero h1 { font-size: 3.2rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.25rem; max-width: 640px; margin: 0 auto 2rem; color: #dff3e8; line-height: 1.6; }
+    .cta { display: inline-flex; gap: 1rem; }
+    .cta a {
+      padding: 0.8rem 1.8rem; border-radius: 8px; text-decoration: none; font-weight: 600;
+    }
+    .primary { background: #f4a259; color: #1b4d3e; }
+    .ghost { border: 2px solid #fff; color: #fff; }
+    .features { max-width: 1000px; margin: 3rem auto; padding: 0 1.5rem; display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    .card { background: #f4f8f6; border-radius: 12px; padding: 1.6rem; }
+    .card h3 { color: #2f7d5b; margin-bottom: 0.5rem; }
+    .card p { color: #4a5a52; line-height: 1.6; }
+    footer { text-align: center; padding: 2rem; color: #6a7c72; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <h1>GiftLink</h1>
+      <p>A community marketplace for giving pre-loved items a second life. List what you no longer
+         need, and find gifts from neighbors, all for free.</p>
+      <div class="cta">
+        <a class="primary" href="#browse">Browse Gifts</a>
+        <a class="ghost" href="#join">Join the Community</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="features" id="browse">
+    <div class="card">
+      <h3>Browse the catalog</h3>
+      <p>Explore furniture, sports gear, appliances, and more, each listed with its condition and age.</p>
+    </div>
+    <div class="card">
+      <h3>Search and filter</h3>
+      <p>Filter by category and condition to quickly find exactly the kind of gift you are looking for.</p>
+    </div>
+    <div class="card" id="join">
+      <h3>Give back</h3>
+      <p>Register in seconds, list an item, and help someone in your community while reducing waste.</p>
+    </div>
+  </section>
+
+  <footer>GiftLink · Full-Stack Capstone Project · Built with React, Node.js, Express, and MongoDB</footer>
+</body>
+</html>
